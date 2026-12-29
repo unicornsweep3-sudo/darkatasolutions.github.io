@@ -2,8 +2,10 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <meta name="description" content="Darkata Solutions provides independent consultancy in data, business systems, automation and process improvement.">
 
 <title>Darkata Solutions | Data, Systems & Automation</title>
@@ -123,7 +125,7 @@ button:focus-visible {
     flex-wrap: wrap;
 }
 
-/* NAVIGATION */
+/* HEADER AND NAVIGATION */
 
 header {
     background: white;
@@ -141,7 +143,6 @@ header {
 .brand {
     font-size: 25px;
     font-weight: 700;
-    letter-spacing: -0.9px;
     color: var(--navy);
     text-decoration: none;
     white-space: nowrap;
@@ -150,6 +151,13 @@ header {
 .brand span {
     color: var(--blue);
     font-weight: 400;
+}
+
+.brand img {
+    display: block;
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
 }
 
 nav {
@@ -210,12 +218,6 @@ nav a.btn {
     margin-bottom: 28px;
 }
 
-.hero-image {
-    width: 100%;
-    display: block;
-    object-fit: contain;
-}
-
 .hero-visual {
     min-width: 0;
     display: flex;
@@ -223,7 +225,16 @@ nav a.btn {
     justify-content: center;
 }
 
-/* INTRODUCTION */
+.hero-image {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    object-fit: contain;
+    background: transparent;
+}
+
+/* ABOUT */
 
 .introduction {
     display: grid;
@@ -385,7 +396,7 @@ footer {
 
 /* TABLET */
 
-@media(max-width: 1050px) {
+@media (max-width: 1050px) {
 
     .container {
         width: calc(100% - 56px);
@@ -403,11 +414,12 @@ footer {
         grid-template-columns: 1fr;
         gap: 8px;
     }
+
 }
 
 /* MOBILE */
 
-@media(max-width: 760px) {
+@media (max-width: 760px) {
 
     .container {
         width: calc(100% - 36px);
@@ -421,6 +433,11 @@ footer {
 
     .brand {
         font-size: 21px;
+    }
+
+    .brand img {
+        width: 56px;
+        height: 56px;
     }
 
     .menu {
@@ -482,18 +499,23 @@ footer {
         align-items: flex-start;
         flex-direction: column;
     }
+
 }
 
-@media(max-width: 420px) {
+@media (max-width: 420px) {
+
     .platform-list {
         grid-template-columns: 1fr;
     }
+
 }
 
-@media(prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce) {
+
     html {
         scroll-behavior: auto;
     }
+
 }
 
 </style>
@@ -501,13 +523,22 @@ footer {
 
 <body>
 
-<!-- NAVIGATION -->
+<!-- HEADER -->
 
 <header id="home">
+
     <div class="container header-inner">
 
-        <a class="brand" href="#home">
-            Darkata <span>Solutions</span>
+        <a class="brand" 
+           href="#home"
+           aria-label="Darkata Solutions home">
+
+            <img src="darkata_solutions_logo.webp"
+                 alt="Darkata Solutions"
+                 onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+
+            <span hidden>Darkata Solutions</span>
+
         </a>
 
         <button class="menu"
@@ -518,18 +549,26 @@ footer {
         </button>
 
         <nav id="navigation" aria-label="Main navigation">
+
             <a href="#about">About</a>
+
             <a href="#services">Services</a>
+
             <a href="#technology">Technology</a>
-            <a class="btn" href="#contact">Get in touch</a>
+
+            <a class="btn" href="#contact">
+                Get in touch
+            </a>
+
         </nav>
 
     </div>
+
 </header>
 
 <main>
 
-<!-- HERO -->
+<!-- HERO SECTION -->
 
 <section class="hero">
 
@@ -537,7 +576,9 @@ footer {
 
         <div>
 
-            <h1>Data. Systems. Automation. Delivered Simply.</h1>
+            <h1>
+                Data. Systems. Automation. Delivered Simply.
+            </h1>
 
             <p>
                 Practical technology solutions to help
@@ -562,8 +603,8 @@ footer {
         <div class="hero-visual">
 
             <img class="hero-image"
-                 src="BannerLogo.jpeg"
-                 alt="Darkata Solutions banner"
+                 src="DarkataLogo.png"
+                 alt="Darkata Solutions"
                  onerror="this.hidden=true;this.parentElement.hidden=true">
 
         </div>
@@ -578,7 +619,9 @@ footer {
 
     <div class="container introduction">
 
-        <h2>Technology that supports the way you work.</h2>
+        <h2>
+            Technology that supports the way you work.
+        </h2>
 
         <p>
             Darkata Solutions provides independent consultancy
@@ -697,33 +740,51 @@ footer {
         <ul class="platform-list">
 
             <li>
+
                 <strong>Microsoft Power Apps</strong>
+
                 <p>Business application development</p>
+
             </li>
 
             <li>
+
                 <strong>Microsoft Dataverse</strong>
+
                 <p>Structured data and relationships</p>
+
             </li>
 
             <li>
+
                 <strong>Power Automate</strong>
+
                 <p>Workflows and process automation</p>
+
             </li>
 
             <li>
+
                 <strong>Power Pages</strong>
+
                 <p>Business portals and web interfaces</p>
+
             </li>
 
             <li>
+
                 <strong>Power BI</strong>
+
                 <p>Business reporting and analysis</p>
+
             </li>
 
             <li>
+
                 <strong>Airtable</strong>
+
                 <p>Flexible operational systems</p>
+
             </li>
 
         </ul>
@@ -755,14 +816,18 @@ footer {
                href="https://airtable.com/appc3JOP3TkBOsZh4/pagdQ81bkmVrFKUEr/form"
                target="_blank"
                rel="noopener noreferrer">
+
                 Request support
+
             </a>
 
             <a class="btn btn-outline"
                href="https://www.linkedin.com/company/darkata-solutions/"
                target="_blank"
                rel="noopener noreferrer">
+
                 LinkedIn
+
             </a>
 
         </div>
@@ -780,8 +845,10 @@ footer {
     <div class="container footer-inner">
 
         <span>
+
             © <span id="year">2026</span> Darkata Solutions.
             All rights reserved.
+
         </span>
 
         <div class="footer-links">
@@ -798,7 +865,7 @@ footer {
 
 </footer>
 
-<!-- ANALYTICS -->
+<!-- ANALYTICS PREFERENCES -->
 
 <section class="container" id="analytics" hidden>
 
@@ -827,29 +894,38 @@ footer {
 
 <script>
 
-// Mobile navigation
+// MOBILE NAVIGATION
 
 const menu = document.getElementById("menu-button");
 const nav = document.getElementById("navigation");
 
 menu.addEventListener("click", () => {
+
     menu.setAttribute(
         "aria-expanded",
         String(nav.classList.toggle("open"))
     );
+
 });
 
 nav.querySelectorAll("a").forEach(link => {
+
     link.addEventListener("click", () => {
+
         nav.classList.remove("open");
+
         menu.setAttribute("aria-expanded", "false");
+
     });
+
 });
+
+// COPYRIGHT YEAR
 
 document.getElementById("year").textContent =
     new Date().getFullYear();
 
-// Google Analytics — load only after acceptance
+// GOOGLE ANALYTICS
 
 const id = "G-VFJLPX95RN";
 const key = "darkata.analytics";
@@ -858,18 +934,25 @@ const panel = document.getElementById("analytics");
 let choice;
 
 try {
+
     choice = localStorage.getItem(key);
+
 } catch(e) {}
+
+// Load analytics only after acceptance
 
 function enableAnalytics() {
 
     window["ga-disable-" + id] = false;
 
     if(window.gtag) {
+
         window.gtag("consent", "update", {
             analytics_storage: "granted"
         });
+
         return;
+
     }
 
     window.dataLayer = window.dataLayer || [];
@@ -900,6 +983,7 @@ function enableAnalytics() {
         "https://www.googletagmanager.com/gtag/js?id=" + id;
 
     document.head.appendChild(script);
+
 }
 
 function disableAnalytics() {
@@ -907,9 +991,11 @@ function disableAnalytics() {
     window["ga-disable-" + id] = true;
 
     if(window.gtag) {
+
         window.gtag("consent", "update", {
             analytics_storage: "denied"
         });
+
     }
 
     const host = location.hostname;
@@ -917,7 +1003,9 @@ function disableAnalytics() {
     const parts = host.split(".");
 
     for(let i = 1; i < parts.length - 1; i++) {
+
         domains.push("." + parts.slice(i).join("."));
+
     }
 
     document.cookie.split(";").forEach(cookie => {
@@ -927,40 +1015,57 @@ function disableAnalytics() {
         if(/^(_ga($|_)|_gid$|_gat)/.test(name)) {
 
             domains.forEach(domain => {
+
                 document.cookie =
                     name + "=; Max-Age=0; path=/" +
                     (domain ? "; domain=" + domain : "");
+
             });
 
         }
+
     });
+
 }
 
 if(choice === "yes") {
+
     enableAnalytics();
+
 } else if(choice === "no") {
+
     disableAnalytics();
+
 } else {
+
     panel.hidden = false;
+
 }
 
 function remember(value) {
 
     try {
+
         localStorage.setItem(key, value);
+
     } catch(e) {}
 
     panel.hidden = true;
+
 }
 
 document.getElementById("accept-analytics").onclick = () => {
+
     remember("yes");
     enableAnalytics();
+
 };
 
 document.getElementById("reject-analytics").onclick = () => {
+
     remember("no");
     disableAnalytics();
+
 };
 
 document.getElementById("analytics-settings").onclick = () => {
@@ -968,8 +1073,11 @@ document.getElementById("analytics-settings").onclick = () => {
     panel.hidden = !panel.hidden;
 
     if(!panel.hidden) {
+
         document.getElementById("accept-analytics").focus();
+
     }
+
 };
 
 </script>
