@@ -5,7 +5,6 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
 <meta name="description" content="Darkata Solutions provides independent consultancy in data, business systems, automation and process improvement.">
 
 <title>Darkata Solutions | Data, Systems & Automation</title>
@@ -133,31 +132,41 @@ header {
 }
 
 .header-inner {
-    min-height: 83px;
+    min-height: 116px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 30px;
 }
 
-.brand {
-    font-size: 25px;
-    font-weight: 700;
-    color: var(--navy);
-    text-decoration: none;
-    white-space: nowrap;
-}
+/* HOME LOGO */
 
-.brand span {
-    color: var(--blue);
-    font-weight: 400;
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 145px;
+    height: 100px;
+    background: #53585f;
+    overflow: hidden;
+    flex-shrink: 0;
+    text-decoration: none;
 }
 
 .brand img {
     display: block;
-    width: 72px;
-    height: 72px;
+    width: 145px;
+    height: 145px;
+    max-width: none;
     object-fit: contain;
+    flex-shrink: 0;
+}
+
+.brand span {
+    color: white;
+    font-size: 15px;
+    white-space: normal;
+    text-align: center;
 }
 
 nav {
@@ -190,7 +199,7 @@ nav a.btn {
     color: var(--navy);
 }
 
-/* HERO */
+/* MAIN HERO */
 
 .hero {
     background: var(--navy);
@@ -218,20 +227,26 @@ nav a.btn {
     margin-bottom: 28px;
 }
 
+/* MAIN LOGO */
+
 .hero-visual {
     min-width: 0;
     display: flex;
     align-items: center;
     justify-content: center;
+    height: clamp(300px, 30vw, 390px);
+    overflow: hidden;
 }
 
 .hero-image {
     display: block;
-    width: 100%;
-    max-width: 380px;
+    width: min(100%, 540px);
+    max-width: none;
     height: auto;
+    max-height: none;
     object-fit: contain;
     background: transparent;
+    flex-shrink: 0;
 }
 
 /* ABOUT */
@@ -375,7 +390,7 @@ footer {
     text-decoration: underline;
 }
 
-/* ANALYTICS PREFERENCES */
+/* ANALYTICS */
 
 #analytics {
     margin: 0 auto 22px;
@@ -426,18 +441,19 @@ footer {
     }
 
     .header-inner {
-        min-height: 68px;
+        min-height: 88px;
         flex-wrap: wrap;
         gap: 0;
     }
 
     .brand {
-        font-size: 21px;
+        width: 100px;
+        height: 80px;
     }
 
     .brand img {
-        width: 56px;
-        height: 56px;
+        width: 112px;
+        height: 112px;
     }
 
     .menu {
@@ -483,8 +499,14 @@ footer {
         font-size: 18px;
     }
 
+    .hero-visual {
+        height: 250px;
+    }
+
     .hero-image {
-        max-height: 220px;
+        width: min(100%, 360px);
+        max-height: none;
+        height: auto;
     }
 
     .section {
@@ -545,7 +567,9 @@ footer {
                 id="menu-button"
                 aria-expanded="false"
                 aria-controls="navigation">
+
             Menu
+
         </button>
 
         <nav id="navigation" aria-label="Main navigation">
@@ -603,9 +627,8 @@ footer {
         <div class="hero-visual">
 
             <img class="hero-image"
-                 src="darkata_solutions_logo.webp"
-                 alt="Darkata Solutions"
-                 onerror="this.hidden=true;this.parentElement.hidden=true">
+                 src="darkata_solutions_logo.webp?v=2"
+                 alt="Darkata Solutions">
 
         </div>
 
@@ -938,8 +961,6 @@ try {
     choice = localStorage.getItem(key);
 
 } catch(e) {}
-
-// Load analytics only after acceptance
 
 function enableAnalytics() {
 
