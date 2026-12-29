@@ -139,31 +139,26 @@ header {
     gap: 30px;
 }
 
-/* HOME LOGO */
+/* TRANSPARENT HOME EMBLEM */
 
 .brand {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 145px;
-    height: 100px;
-    background: #53585f;
-    overflow: hidden;
+    background: transparent;
     flex-shrink: 0;
     text-decoration: none;
 }
 
 .brand img {
     display: block;
-    width: 145px;
-    height: 145px;
-    max-width: none;
+    width: 110px;
+    height: auto;
     object-fit: contain;
-    flex-shrink: 0;
 }
 
 .brand span {
-    color: white;
+    color: var(--navy);
     font-size: 15px;
     white-space: normal;
     text-align: center;
@@ -446,14 +441,9 @@ footer {
         gap: 0;
     }
 
-    .brand {
-        width: 100px;
-        height: 80px;
-    }
-
     .brand img {
-        width: 112px;
-        height: 112px;
+        width: 80px;
+        height: auto;
     }
 
     .menu {
@@ -555,7 +545,7 @@ footer {
            href="#home"
            aria-label="Darkata Solutions home">
 
-            <img src="Metallic hexagonal emblem with dotted accents.png"
+            <img src="Metallic%20hexagonal%20emblem%20with%20dotted%20accents.png"
                  alt="Darkata Solutions"
                  onerror="this.hidden=true;this.nextElementSibling.hidden=false">
 
