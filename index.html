@@ -145,7 +145,10 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: transparent;
+    background: transparent !important;
+    width: auto;
+    height: auto;
+    overflow: visible;
     flex-shrink: 0;
     text-decoration: none;
 }
@@ -154,6 +157,7 @@ header {
     display: block;
     width: 110px;
     height: auto;
+    background: transparent !important;
     object-fit: contain;
 }
 
@@ -336,6 +340,64 @@ nav a.btn {
     margin-top: 4px;
 }
 
+/* CLIENT REVIEWS */
+
+.reviews-section {
+    background: white;
+    border-top: 1px solid var(--line);
+}
+
+.review-heading {
+    margin-bottom: 30px;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: 1.55fr 1fr;
+    gap: 48px;
+}
+
+.review {
+    margin: 0;
+    border-top: 2px solid var(--line);
+    padding-top: 22px;
+    min-width: 0;
+}
+
+.review-stars {
+    color: #a66a00;
+    font-size: 22px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.review blockquote {
+    margin: 0 0 18px;
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--ink);
+}
+
+.review figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.review figcaption strong {
+    font-size: 16px;
+    color: var(--navy);
+}
+
+.review figcaption span {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.review figcaption a {
+    font-size: 14px;
+}
+
 /* CONTACT */
 
 .contact {
@@ -507,6 +569,11 @@ footer {
         padding: 18px 0;
     }
 
+    .reviews-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
     .contact-inner {
         align-items: flex-start;
         flex-direction: column;
@@ -547,7 +614,7 @@ footer {
 
             <img src="Metallic%20hexagonal%20emblem%20with%20dotted%20accents.png"
                  alt="Darkata Solutions"
-                 onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                 onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='Metallic%20hexagonal%20emblem%20with%20dotted%20accents.webp';}else{this.hidden=true;this.nextElementSibling.hidden=false;}">
 
             <span hidden>Darkata Solutions</span>
 
@@ -569,6 +636,8 @@ footer {
             <a href="#services">Services</a>
 
             <a href="#technology">Technology</a>
+
+            <a href="#reviews">Reviews</a>
 
             <a class="btn" href="#contact">
                 Get in touch
@@ -801,6 +870,92 @@ footer {
             </li>
 
         </ul>
+
+    </div>
+
+</section>
+
+<!-- CLIENT REVIEWS -->
+
+<section class="section reviews-section" id="reviews">
+
+    <div class="container">
+
+        <h2 class="review-heading">
+            What our clients say
+        </h2>
+
+        <div class="reviews-grid">
+
+            <!-- STEVE KINCAID -->
+
+            <figure class="review">
+
+                <div class="review-stars"
+                     role="img"
+                     aria-label="5 out of 5 stars">
+
+                    ★★★★★
+
+                </div>
+
+                <blockquote>
+                    Delivered a IT training course for beginners.
+                    Took people from zero knowledge to using excell
+                    in a meaningful way. Also helped some of the guys
+                    and girls with Outlook and general Internet usage
+                    I.e. uploading and downloading from sites to
+                    assist in job searches and applications.
+                    Will definitely be using this service again for
+                    further up skill our staff and residents.
+                </blockquote>
+
+                <figcaption>
+
+                    <strong>Steve Kincaid</strong>
+
+                    <span>Onward Lives · Google review</span>
+
+                </figcaption>
+
+            </figure>
+
+            <!-- STEVEN ASPIN -->
+
+            <figure class="review">
+
+                <div class="review-stars"
+                     role="img"
+                     aria-label="5 out of 5 stars">
+
+                    ★★★★★
+
+                </div>
+
+                <blockquote>
+                    Have worked together in the past -and work
+                    together again anytime. 👍
+                </blockquote>
+
+                <figcaption>
+
+                    <strong>Steven Aspin</strong>
+
+                    <span>Google review</span>
+
+                    <a href="https://www.stevenaspin.co.uk/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        stevenaspin.co.uk
+
+                    </a>
+
+                </figcaption>
+
+            </figure>
+
+        </div>
 
     </div>
 
